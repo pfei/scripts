@@ -1,26 +1,21 @@
-#!/usr/bin/env python3
 """
 Unit tests for rfwmtime.py
-Run with: python -m pytest test_rfwmtime.py -v
+Run with: uv run pytest
 """
 
+import logging
 import os
-import sys
 from pathlib import Path
 
 import pytest
 
-# Ensures rfwmtime.py is importable from the same directory
-sys.path.insert(0, str(Path(__file__).parent))
-
-from utils.rfwmtime import (
+from src.utils.rfwmtime import (
     _ALREADY_PREFIXED,
     _unique_path,
     collect_directories,
     is_protected,
     process_directory,
 )
-import logging
 
 # Silent logger for testing purposes
 _NULL_LOGGER = logging.getLogger("test_null")
@@ -60,7 +55,7 @@ class TestIsProtected:
 
         fake_path = Path("/mnt/totally_safe_place/my_project")
         with patch(
-            "utils.rfwmtime.PROTECTED_DIRS", frozenset({Path("/etc"), Path("/tmp")})
+            "src.utils.rfwmtime.PROTECTED_DIRS", frozenset({Path("/etc"), Path("/tmp")})
         ):
             assert is_protected(fake_path) is False
 
@@ -70,7 +65,7 @@ class TestIsProtected:
 
         fake_path = Path("/mnt/totally_safe_place/sub/deep")
         with patch(
-            "utils.rfwmtime.PROTECTED_DIRS", frozenset({Path("/etc"), Path("/tmp")})
+            "src.utils.rfwmtime.PROTECTED_DIRS", frozenset({Path("/etc"), Path("/tmp")})
         ):
             assert is_protected(fake_path) is False
 
