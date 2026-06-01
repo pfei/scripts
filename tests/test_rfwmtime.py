@@ -1,15 +1,10 @@
-"""
-Unit tests for rfwmtime.py
-Run with: uv run pytest
-"""
-
 import logging
 import os
 from pathlib import Path
 
 import pytest
 
-from src.utils.rfwmtime import (
+from utils.rfwmtime import (
     _ALREADY_PREFIXED,
     _unique_path,
     collect_directories,
