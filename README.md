@@ -46,4 +46,6 @@ The `dev/` tools allow seamless navigation from your terminal directly into a ru
 
 To run the test suite inside the local environment:
 
-.venv/bin/pytest tests/
+```bash
+uv run pytest tests/
+```
