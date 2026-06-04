@@ -52,7 +52,7 @@ def main():
 
     print(f"🚀 Scanning {target_dir} for outdated repositories...\n")
 
-    for entry in target_dir.iterdir():
+    for entry in sorted(target_dir.iterdir()):
         if entry.is_dir() and is_git_repo(entry):
             check_repo(entry)
 
