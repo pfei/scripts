@@ -17,11 +17,23 @@ Some tools require the following system packages to be installed:
 - `ripgrep` (`rg`): For fast code searching.
 - `fzf`: For fuzzy selection in the CLI.
 
+- `uv`: Python package manager used to create and sync the virtual environment.
+  Install via: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+
+
 ## Installation
 
-This repository uses a centralized installer that deploys virtual environment-isolated binary wrappers straight to your local path (`~/.local/bin`):
 
+This repository uses a centralized installer that deploys virtual environment-isolated
+binary wrappers straight to your local path (`~/.local/bin`):
+
+```bash
+# 1. Create and sync the virtual environment
+uv sync
+
+# 2. Deploy the shims
 ./setup.py
+```
 
 ## Usage: Developer Bridge
 
