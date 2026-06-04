@@ -51,6 +51,23 @@ The `dev/` tools allow seamless navigation from your terminal directly into a ru
 - `hx-find <pattern>`: Search code using `ripgrep` and `fzf`, then jump to the selected result in Helix.
 - `hx-jump <file:line>`: Directly command a `tmux` pane running Helix to open a specific file and line.
 
+
+## Usage: Desktop Tools
+
+### Touchpad toggle
+
+Two shims are deployed to `~/.local/bin`:
+
+- `toggle-touchpad`: Toggles the touchpad on/off via `xinput`.
+- `toggle-touchpad-click`: Wrapper that enforces `DISPLAY=:0` before calling
+  `toggle-touchpad`. Use this one for desktop shortcuts, which launch outside
+  the X session and would otherwise fail silently.
+
+To bind it to a key in MATE:
+**System → Preferences → Keyboard → Shortcuts → Add**
+Command: `toggle-touchpad-click`
+
+
 ## Testing
 
 To run the test suite inside the local environment:
