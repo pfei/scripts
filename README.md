@@ -13,16 +13,25 @@ A collection of local utility scripts, desktop environment tweaks, and automatio
 
 ## Prerequisites
 
-Some tools require the following system packages to be installed:
+### System packages
+
+```bash
+sudo apt install ripgrep fzf xinput
+```
+
 - `ripgrep` (`rg`): For fast code searching.
 - `fzf`: For fuzzy selection in the CLI.
+- `xinput`: For touchpad toggle support.
 
-- `uv`: Python package manager used to create and sync the virtual environment.
-  Install via: `curl -LsSf https://astral.sh/uv/install.sh | sh`
+### uv
 
+Python package manager used to create and sync the virtual environment:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
 
 ## Installation
-
 
 This repository uses a centralized installer that deploys virtual environment-isolated
 binary wrappers straight to your local path (`~/.local/bin`):
