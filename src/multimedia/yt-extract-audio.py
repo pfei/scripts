@@ -26,6 +26,8 @@ def main():
 
     cmd = [
         os.fspath(ytdlp_bin),
+        "--cookies-from-browser",
+        "chrome",
         "--extract-audio",
         "--audio-format",
         "best",
