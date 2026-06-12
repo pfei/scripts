@@ -105,6 +105,7 @@ def main():
         bin_dir / "git-sync-check": repo_root / "src" / "dev" / "git-sync-check.py",
         bin_dir / "check-pass": repo_root / "src" / "utils" / "check-pass.py",
         bin_dir / "new-project": repo_root / "src" / "dev" / "new-project.py",
+        bin_dir / "git-scan": repo_root / "src" / "dev" / "git-scan.py",
     }
 
     for target, src in commands_to_install.items():
