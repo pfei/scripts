@@ -94,6 +94,10 @@ def main():
         / "toggle-touchpad-wrapper.py",
         bin_dir / "bv360": repo_root / "src" / "multimedia" / "yt-download-360p.py",
         bin_dir / "yta": repo_root / "src" / "multimedia" / "yt-extract-audio.py",
+        bin_dir / "ytfa": repo_root
+        / "src"
+        / "multimedia"
+        / "yt-extract-fusion-audio.py",
         bin_dir / "battery_monitor": repo_root
         / "src"
         / "services"
