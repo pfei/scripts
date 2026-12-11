@@ -106,6 +106,7 @@ def main():
         bin_dir / "rfwmtime": repo_root / "src" / "utils" / "rfwmtime.py",
         bin_dir / "hx-jump": repo_root / "src" / "dev" / "hx-jump.py",
         bin_dir / "hx-find": repo_root / "src" / "dev" / "hx-find.py",
+        bin_dir / "hx-send-ipython": repo_root / "src" / "dev" / "hx-send-ipython.py",
         bin_dir / "git-sync-check": repo_root / "src" / "dev" / "git-sync-check.py",
         bin_dir / "check-pass": repo_root / "src" / "utils" / "check-pass.py",
         bin_dir / "new-project": repo_root / "src" / "dev" / "new-project.py",
