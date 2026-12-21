@@ -28,6 +28,8 @@ def main():
         os.fspath(ytdlp_bin),
         "--cookies-from-browser",
         "chrome",
+        "--remote-components",
+        "ejs:github",
         "-f",
         "bestvideo[height<=360]+bestaudio/best[height<=360]",
         "--output",
