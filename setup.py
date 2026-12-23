@@ -102,6 +102,8 @@ def main():
         / "src"
         / "multimedia"
         / "yt-extract-fusion-audio.py",
+        bin_dir / "to-webm": repo_root / "src" / "multimedia" / "to-webm.py",
+        bin_dir / "video-poster": repo_root / "src" / "multimedia" / "video-poster.py",
         bin_dir / "battery_monitor": repo_root
         / "src"
         / "services"
