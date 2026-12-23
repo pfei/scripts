@@ -92,6 +92,10 @@ def main():
         / "src"
         / "desktop"
         / "toggle-touchpad-wrapper.py",
+        bin_dir / "mate-custom-keybindings": repo_root
+        / "src"
+        / "desktop"
+        / "mate-custom-keybindings.py",
         bin_dir / "bv360": repo_root / "src" / "multimedia" / "yt-download-360p.py",
         bin_dir / "yta": repo_root / "src" / "multimedia" / "yt-extract-audio.py",
         bin_dir / "ytfa": repo_root
